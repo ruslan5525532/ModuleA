@@ -1,0 +1,480 @@
+:root{
+    --min-width:450px;
+    --updated-min-width:250px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    top:0;
+    
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    height: 70px;
+    padding-inline: 50px;
+    z-index: 4;
+
+    background: rgba(255, 255, 255, 0.2);
+    filter: blur(0.5px);
+
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+
+
+header nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+main {
+    background-image: url(./assets/image\ copy\ 2.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position:relative;
+    height: 744px;
+    display: flex;
+    flex-direction: column;
+    border:10px solid blue;
+
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.window{
+    
+    width: 900px;
+    position:relative;
+    padding-inline:20px;
+
+    height: 400px;
+    border-radius: 20px;
+    background:white;
+    background-image: url(./assets/bg-aquarium.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.window .container{
+    display: flex;
+    align-items: center;
+    color:white;
+
+}
+.flex{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.window .logo{
+    width: 50px;
+    height: 50px;
+}
+
+.aquarium{
+    width: 650px;
+    height:300px;
+    border-radius: 20px;
+    
+    background-image: url(./assets/aquarium.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    background-position: center;
+}
+.window .chat{
+    position:relative;
+    width: 100%;
+    padding:30px;
+
+
+
+}
+.chat-line.left{
+    display: flex;
+    justify-content: left;
+    border-radius: 20px;
+}
+.chat-line.right{
+    display: flex;
+    justify-content: right;
+    border-radius: 20px;
+}
+.chat-line  p   {
+    background:white;
+    border-radius: 20px;
+    padding:7px;
+}
+.flex_status{
+    display: flex;
+    margin-bottom: 20px;
+    ;
+    gap:55px;
+    margin-top:80px;
+
+}
+.aquarium_status{
+    background:white;
+    height: 250px;
+    width: 350px;
+    border-radius: 20px;
+    padding:20px;
+    font-weight: 900;
+    color: black;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:10px;
+
+}
+.price{
+    display: flex ;
+}
+.delp_logo {
+background:rgb(105, 105, 255);
+border-radius: 20px;
+padding:3px;
+height: 35px;
+width: 35px;
+
+}
+.seekbar{
+    width: 70%;
+    height: 10px;
+    border-radius: 20px;
+
+    background:rgb(162, 162, 255);
+}
+.seekbar hr{
+    height: 100%;
+    border-radius: 20px;
+    
+    
+
+}
+.firsthr{
+    width: 60%;
+    background:rgb(78, 78, 203);
+}
+.secondhr{
+    width: 40%;
+    background:rgb(255, 145, 0);
+}
+
+.second{
+    margin-top:40px;
+}
+.second_panel{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-width: 350px;
+}
+
+.third_panel img {
+    background-image: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    
+    
+}
+.third_panel{
+    background-color: white;
+     height: 250px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    border-radius: 20px;
+    padding:20px;
+
+    
+}
+input::placeholder,textarea::placeholder{
+    color:black
+}
+.search_bar img{
+    height: 20px;
+
+}
+.search_bar{
+    gap:5px;
+    height: 40px;
+    width: 100%;
+    padding-inline:20px;
+    display: flex;
+    background: rgb(222, 255, 244);
+    border-radius: 20px;
+    align-items: center;
+
+}
+.aquarium_status,.third_panel,.second_panel .video{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+}
+.video{
+    max-width: 600px;
+    height: 250px;
+    box-shadow: rgba(0, 0, 0, 1);
+    border-radius: 20px;
+    background-size: cover;
+    object-fit: cover;
+}
+#about-ocean{
+    height: auto;
+    width: 100%;      
+    background-image: url(./assets/underwater-scene-happy-untouched-ocean-life-generative-ai.jpg) ;
+    border:solid;
+border:10px solid blue;
+}
+#about-ocean img{
+max-width: 400px;
+max-height: 400px;
+;
+
+}
+#about-ocean .cart{
+    /* border:solid; */
+    text-align: center;
+    min-height: 350px;
+    min-width: 350px;
+}
+
+.cart_row{
+    display:flex ;
+    justify-content: center;
+    
+    
+}
+.cart h1{
+font-size: 2.5em;;
+}
+
+.section-menu{
+border:2px solid blue;
+-webkit-backdrop-filter:blur(10px);
+padding:20px;
+text-align: center;
+}
+.section-contact_form{
+    display: flex;
+    margin-top:10px;
+
+    flex-direction: column;
+    gap:10px;
+    
+
+}
+.section-contact_form button{
+    padding:10px 20px;
+    border-radius: 20px;
+    background:transparent;
+    font-weight: bold;
+}
+.text-field{
+    background:transparent;
+    padding:10px 20px;
+    backdrop-filter: 20px;
+    color:white;
+    border-radius: 20px;
+    
+    
+}
+.about_aquarium{
+    height: 749px;
+    border: 5px solid blue;
+    background-image: url(./assets/image\ copy.png );
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    font-size: 2em;
+    /* color:white  */
+    font-family: "Playwrite NZ Basic", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+     font-style: normal;
+
+
+}
+@media (max-width: 900px) {
+    header {
+        padding-inline: 20px;
+    }
+
+    header nav ul {
+        gap: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 1000px) {
+    .window {
+        width: 95%;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .aquarium {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        height: auto;
+        padding-top: 120px;
+        padding-bottom: 40px;
+    }
+
+    .chat {
+        padding: 15px;
+    }
+
+    .chat-line p {
+        font-size: 14px;
+    }
+}
+@media (max-width: 1200px) {
+    .flex_status {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+    main{
+        height: auto;
+    }
+   
+}
+@media (max-width:748px) {
+    
+    .aquarium_status,.second_panel .video,.third_panel {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin:0 auto;
+        border:solid;
+        width: 450px;
+        min-width:var(--min-width);        
+    }
+}
+
+@media (max-width: 700px) {
+    .flex_status {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+    }
+   
+
+    
+
+    .aquarium_status{
+        width: 400px;
+    }
+    main{
+        height: auto;
+    }
+
+    .second_panel img {
+        width: 100%;
+        height: auto;
+    }
+}
+@media (max-width: 800px) {
+    .about_aquarium {
+        font-size: 1.3em;
+        padding: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+    
+}
+
+@media (max-width: 500px) {
+    .about_aquarium {
+        font-size: 1em;
+    }
+    
+      .third_panel,.second_panel .video,.aquarium_status {
+        max-width: 300px;
+        min-width:var(--updated-min-width); 
+        /* height: auto; */
+    }
+    .third_panel{
+        font-size: 0.7em;
+    }
+}
+@media (max-width: 900px) {
+    .cart_row {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .cart {
+        width: 90%;
+    }
+
+    .cart h1 {
+        font-size: 1.5em;
+    }
+}
+@media (max-width: 600px) {
+    .section-menu {
+        padding: 15px;
+    }
+
+    .text-field {
+        font-size: 14px;
+    }
+
+    .section-contact_form button {
+        width: 100%;
+    }
+    
+}
